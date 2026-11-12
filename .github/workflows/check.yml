@@ -1,0 +1,24 @@
+# The same check Tommos runs when a person adds this module (MOD-02.1): the manifest, the tools by version, and each
+# example run twice. A push that breaks the module fails here before anyone adds it.
+name: check
+on:
+  push:
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: npm install
+      - run: pip install -r requirements.txt
+      - run: npx tommos-module check . --entry find.ts
+      - run: npx tommos-module check . --entry find.py
+      # The example of a prospect module. Delete these two lines when you delete the folder.
+      - run: npx tommos-module check prospect-example --entry find.py
+      - run: npx tommos-module check prospect-example --entry find.ts

@@ -1,0 +1,15 @@
+{
+  "manifest_version": 1,
+  "name": "fictional-tenders",
+  "title": "Fictional tenders (an example)",
+  "about": "The example module: the open notices of a fictional register, a small file kept in the reference module itself. No notice is real.",
+  "kind": "bid",
+  "contract": { "version": 1 },
+  "entry": "find.ts",
+  "sdk": { "version": "0.1.0" },
+  "schedule": { "every_minutes": 1440 },
+  "secrets": [],
+  "hosts": ["raw.githubusercontent.com"],
+  "time_limit_seconds": 60,
+  "record_sources": ["fictional-register"]
+}

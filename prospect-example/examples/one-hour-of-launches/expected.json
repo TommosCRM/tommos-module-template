@@ -1,0 +1,217 @@
+{
+  "records": [
+    {
+      "domain": "jobworth.io",
+      "name": "JobWorth",
+      "matched": "a Show HN launch with its own website",
+      "evidence": [
+        {
+          "what": "Launched on Hacker News (Show HN)",
+          "url": "https://news.ycombinator.com/item?id=50453706",
+          "date": "2026-11-11",
+          "quote": "Show HN: JobWorth – Paste a job description, see how hard it is to fill"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "domain": "twenty-four-game.app",
+      "name": "Card game",
+      "matched": "a Show HN launch with its own website",
+      "evidence": [
+        {
+          "what": "Launched on Hacker News (Show HN)",
+          "url": "https://news.ycombinator.com/item?id=50453670",
+          "date": "2026-11-11",
+          "quote": "Show HN: Card game, every hand solvable"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "domain": "hackernewstime.com",
+      "name": "Hackernewstime",
+      "matched": "a Show HN launch with its own website",
+      "evidence": [
+        {
+          "what": "Launched on Hacker News (Show HN)",
+          "url": "https://news.ycombinator.com/item?id=50453623",
+          "date": "2026-11-11",
+          "quote": "Show HN: Hackernewstime – Hacker News stories, evolving over time, ranked"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "domain": "heresmyai.com",
+      "name": "Here's My AI",
+      "matched": "a Show HN launch with its own website",
+      "evidence": [
+        {
+          "what": "Launched on Hacker News (Show HN)",
+          "url": "https://news.ycombinator.com/item?id=50453598",
+          "date": "2026-11-11",
+          "quote": "Show HN: Here's My AI – Find the AI tools worth your time"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "domain": "whisperstream.io",
+      "name": "Whisperstream",
+      "matched": "a Show HN launch with its own website",
+      "evidence": [
+        {
+          "what": "Launched on Hacker News (Show HN)",
+          "url": "https://news.ycombinator.com/item?id=50453372",
+          "date": "2026-11-11",
+          "quote": "Show HN: Whisperstream – Free, open-source local dictation for Windows"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "domain": "tylerthinking.com",
+      "name": "AI Purgatory",
+      "matched": "a Show HN launch with its own website",
+      "evidence": [
+        {
+          "what": "Launched on Hacker News (Show HN)",
+          "url": "https://news.ycombinator.com/item?id=50453328",
+          "date": "2026-11-11",
+          "quote": "Show HN: AI Purgatory – how long until AI-exposed workers are back on track"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "domain": "getblame.app",
+      "name": "Blame",
+      "matched": "a Show HN launch with its own website",
+      "evidence": [
+        {
+          "what": "Launched on Hacker News (Show HN)",
+          "url": "https://news.ycombinator.com/item?id=50453240",
+          "date": "2026-11-11",
+          "quote": "Show HN: Blame – a Mac menu-bar app that names what's eating your memory"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "domain": "zaelar.com",
+      "name": "Zaelar",
+      "matched": "a Show HN launch with its own website",
+      "evidence": [
+        {
+          "what": "Launched on Hacker News (Show HN)",
+          "url": "https://news.ycombinator.com/item?id=50453221",
+          "date": "2026-11-11",
+          "quote": "Show HN: Zaelar, self-hostable life agent with voice, UI and network A2A"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "domain": "pageless.space",
+      "name": "Pagless",
+      "matched": "a Show HN launch with its own website",
+      "evidence": [
+        {
+          "what": "Launched on Hacker News (Show HN)",
+          "url": "https://news.ycombinator.com/item?id=50453207",
+          "date": "2026-11-11",
+          "quote": "Show HN: Pagless – Minimal Android Launcher"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "domain": "tiki.li",
+      "name": "blqsort",
+      "matched": "a Show HN launch with its own website",
+      "evidence": [
+        {
+          "what": "Launched on Hacker News (Show HN)",
+          "url": "https://news.ycombinator.com/item?id=50453189",
+          "date": "2026-11-11",
+          "quote": "Show HN: blqsort – A C++ Quicksort Faster Than std:sort"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "domain": "palaner.com",
+      "name": "Palaner",
+      "matched": "a Show HN launch with its own website",
+      "evidence": [
+        {
+          "what": "Launched on Hacker News (Show HN)",
+          "url": "https://news.ycombinator.com/item?id=50453063",
+          "date": "2026-11-11",
+          "quote": "Show HN: Palaner – Skyscanner for things to do, in any town on Earth"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "domain": "unfix.dev",
+      "name": "I checked 10 AI-written patches to real C++ projects",
+      "matched": "a Show HN launch with its own website",
+      "evidence": [
+        {
+          "what": "Launched on Hacker News (Show HN)",
+          "url": "https://news.ycombinator.com/item?id=50453025",
+          "date": "2026-11-11",
+          "quote": "Show HN: I checked 10 AI-written patches to real C++ projects – 6 didn't hold up"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "domain": "paironce.com",
+      "name": "PairOnce",
+      "matched": "a Show HN launch with its own website",
+      "evidence": [
+        {
+          "what": "Launched on Hacker News (Show HN)",
+          "url": "https://news.ycombinator.com/item?id=50452933",
+          "date": "2026-11-11",
+          "quote": "Show HN: PairOnce – Files between phone and computer, no app needed"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "domain": "komr.ad",
+      "name": "Komrad",
+      "matched": "a Show HN launch with its own website",
+      "evidence": [
+        {
+          "what": "Launched on Hacker News (Show HN)",
+          "url": "https://news.ycombinator.com/item?id=50452926",
+          "date": "2026-11-11",
+          "quote": "Show HN: Komrad – an AI agent that does not work for you"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "domain": "mandaboard.aquaflamingolabs.com",
+      "name": "Mandaboard",
+      "matched": "a Show HN launch with its own website",
+      "evidence": [
+        {
+          "what": "Launched on Hacker News (Show HN)",
+          "url": "https://news.ycombinator.com/item?id=50452916",
+          "date": "2026-11-11",
+          "quote": "Show HN: Mandaboard, privacy-focused kindness trove, CBT log and vision board"
+        }
+      ],
+      "score": 2
+    }
+  ],
+  "cursor": {
+    "since": 1794406599
+  }
+}

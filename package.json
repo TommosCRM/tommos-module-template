@@ -1,0 +1,11 @@
+{
+  "name": "my-tommos-module",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tommos-module check ."
+  },
+  "dependencies": {
+    "@tommos/module-sdk": "github:TommosCRM/tommos-module-sdk#v0.1.0"
+  }
+}

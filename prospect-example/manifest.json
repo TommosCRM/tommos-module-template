@@ -1,0 +1,14 @@
+{
+  "manifest_version": 1,
+  "name": "show-hn-launches",
+  "title": "Show HN launches",
+  "about": "The products people launch on Hacker News with «Show HN», each a company with its own website. No key is needed.",
+  "kind": "prospect",
+  "contract": { "version": 1 },
+  "entry": "find.py",
+  "sdk": { "version": "0.1.0" },
+  "schedule": { "every_minutes": 360 },
+  "secrets": [],
+  "hosts": ["hn.algolia.com"],
+  "time_limit_seconds": 60
+}

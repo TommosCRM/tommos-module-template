@@ -1,0 +1,77 @@
+{
+  "about": "Fictional notices for the example module of Tommos. No buyer, notice or amount here is real.",
+  "notices": [
+    {
+      "id": "FN-0001",
+      "status": "open",
+      "title": "Testing of the citizen portal (fictional)",
+      "buyer": "The Borough of Nowhere (fictional)",
+      "posted": "2026-11-09",
+      "due": "2026-12-01",
+      "value": {
+        "amount": 40000,
+        "currency": "GBP"
+      },
+      "text": "A fictional notice: the borough asks for the testing of its citizen portal before it opens.",
+      "country": "GB"
+    },
+    {
+      "id": "FN-0002",
+      "status": "open",
+      "title": "Load testing of a booking system (fictional)",
+      "buyer": "The Fictional Harbour Board",
+      "posted": "2026-11-09",
+      "due": "2026-11-28",
+      "value": {
+        "amount": 25000,
+        "currency": "GBP"
+      },
+      "text": "A fictional notice: the board asks for load tests of its booking system at its busiest hour.",
+      "country": "GB"
+    },
+    {
+      "id": "FN-0003",
+      "status": "cancelled",
+      "title": "Painting of the town hall (fictional)",
+      "buyer": "The Borough of Nowhere (fictional)",
+      "posted": "2026-11-08",
+      "due": "2026-11-30",
+      "text": "A fictional notice, cancelled.",
+      "country": "GB"
+    },
+    {
+      "id": "FN-0004",
+      "status": "open",
+      "title": "Accessibility review of a website (fictional)",
+      "buyer": "The Imaginary College",
+      "posted": "2026-11-07",
+      "due": "2026-11-05",
+      "text": "A fictional notice whose due date has passed.",
+      "country": "GB"
+    },
+    {
+      "id": "FN-0005",
+      "status": "open",
+      "title": "Support of a records system (fictional)",
+      "buyer": "The Imaginary College",
+      "posted": "2026-11-10",
+      "due": "2026-12-15",
+      "value": {
+        "amount": 60000,
+        "currency": "GBP"
+      },
+      "text": "A fictional notice: the college asks for support of its records system for two years.",
+      "country": "GB"
+    },
+    {
+      "id": "FN-0006",
+      "status": "open",
+      "title": "Data migration of a library catalogue (fictional)",
+      "buyer": "The Library of Elsewhere (fictional)",
+      "posted": "2026-11-10",
+      "due": "2026-12-20",
+      "text": "A fictional notice: the library moves its catalogue to a new system.",
+      "country": "GB"
+    }
+  ]
+}

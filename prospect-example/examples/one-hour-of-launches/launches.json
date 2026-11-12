@@ -1,0 +1,242 @@
+{
+ "hits": [
+  {
+   "objectID": "50453706",
+   "title": "Show HN: JobWorth – Paste a job description, see how hard it is to fill",
+   "url": "https://jobworth.io",
+   "author": "heyeddi",
+   "points": 1,
+   "created_at": "2026-11-11T14:16:39Z",
+   "created_at_i": 1794406599
+  },
+  {
+   "objectID": "50453670",
+   "title": "Show HN: Card game, every hand solvable",
+   "url": "https://twenty-four-game.app/",
+   "author": "k-yang",
+   "points": 1,
+   "created_at": "2026-11-11T14:13:30Z",
+   "created_at_i": 1794406410
+  },
+  {
+   "objectID": "50453646",
+   "title": "Show HN: Tensward – Local AI inference optimisation",
+   "url": "https://github.com/Tensward/tensward",
+   "author": "tensward",
+   "points": 2,
+   "created_at": "2026-11-11T14:11:15Z",
+   "created_at_i": 1794406275
+  },
+  {
+   "objectID": "50453641",
+   "title": "Show HN: BackTrail, keep each tab's Back history across browser restarts",
+   "url": "https://lgdventures.github.io/backtrail/",
+   "author": "lgday",
+   "points": 2,
+   "created_at": "2026-11-11T14:10:58Z",
+   "created_at_i": 1794406258
+  },
+  {
+   "objectID": "50453623",
+   "title": "Show HN: Hackernewstime – Hacker News stories, evolving over time, ranked",
+   "url": "https://hackernewstime.com",
+   "author": "MK2k",
+   "points": 2,
+   "created_at": "2026-11-11T14:09:37Z",
+   "created_at_i": 1794406177
+  },
+  {
+   "objectID": "50453598",
+   "title": "Show HN: Here's My AI – Find the AI tools worth your time",
+   "url": "https://heresmyai.com/",
+   "author": "iamtk",
+   "points": 3,
+   "created_at": "2026-11-11T14:07:15Z",
+   "created_at_i": 1794406035
+  },
+  {
+   "objectID": "50453502",
+   "title": "Show HN: LLM Crisis Triage Audit – Deterministic state-space governance",
+   "url": "https://github.com/Recursive-Logic-Core/llm-crisis-triage-audit",
+   "author": "ArchMMM",
+   "points": 1,
+   "created_at": "2026-11-11T13:58:20Z",
+   "created_at_i": 1794405500
+  },
+  {
+   "objectID": "50453411",
+   "title": "Show HN: Hubzoid – Turns a folder of Markdown into an AI agent your team can use",
+   "url": "https://github.com/hubzoid/hubzoid",
+   "author": "KakshilShah",
+   "points": 2,
+   "created_at": "2026-11-11T13:50:44Z",
+   "created_at_i": 1794405044
+  },
+  {
+   "objectID": "50453372",
+   "title": "Show HN: Whisperstream – Free, open-source local dictation for Windows",
+   "url": "https://whisperstream.io",
+   "author": "djacksondev",
+   "points": 2,
+   "created_at": "2026-11-11T13:47:45Z",
+   "created_at_i": 1794404865
+  },
+  {
+   "objectID": "50453328",
+   "title": "Show HN: AI Purgatory – how long until AI-exposed workers are back on track",
+   "url": "https://tylerthinking.com/purgatory/",
+   "author": "orange_joe",
+   "points": 2,
+   "created_at": "2026-11-11T13:43:23Z",
+   "created_at_i": 1794404603
+  },
+  {
+   "objectID": "50453240",
+   "title": "Show HN: Blame – a Mac menu-bar app that names what's eating your memory",
+   "url": "https://getblame.app/",
+   "author": "sidpan2011",
+   "points": 1,
+   "created_at": "2026-11-11T13:35:22Z",
+   "created_at_i": 1794404122
+  },
+  {
+   "objectID": "50453229",
+   "title": "Show HN: Godbolt-in-a-floating-window for Neovim (C, C++, Rust)",
+   "url": "https://github.com/0xdeadf1sh/AssemblyForNeovim",
+   "author": "0xdeadf1sh",
+   "points": 2,
+   "created_at": "2026-11-11T13:34:24Z",
+   "created_at_i": 1794404064
+  },
+  {
+   "objectID": "50453221",
+   "title": "Show HN: Zaelar, self-hostable life agent with voice, UI and network A2A",
+   "url": "https://zaelar.com/",
+   "author": "zaelar",
+   "points": 2,
+   "created_at": "2026-11-11T13:33:43Z",
+   "created_at_i": 1794404023
+  },
+  {
+   "objectID": "50453207",
+   "title": "Show HN: Pagless – Minimal Android Launcher",
+   "url": "https://pageless.space/",
+   "author": "yako21000",
+   "points": 1,
+   "created_at": "2026-11-11T13:32:27Z",
+   "created_at_i": 1794403947
+  },
+  {
+   "objectID": "50453189",
+   "title": "Show HN: blqsort – A C++ Quicksort Faster Than std:sort",
+   "url": "https://tiki.li/blog/about_blqsort",
+   "author": "chrka",
+   "points": 1,
+   "created_at": "2026-11-11T13:31:12Z",
+   "created_at_i": 1794403872
+  },
+  {
+   "objectID": "50453176",
+   "title": "Show HN: I created a library for correctly using SQLite in Go programs",
+   "url": "https://github.com/cattlecloud/litesql",
+   "author": "sethops1",
+   "points": 1,
+   "created_at": "2026-11-11T13:30:26Z",
+   "created_at_i": 1794403826
+  },
+  {
+   "objectID": "50453063",
+   "title": "Show HN: Palaner – Skyscanner for things to do, in any town on Earth",
+   "url": "https://palaner.com/",
+   "author": "johndreic",
+   "points": 1,
+   "created_at": "2026-11-11T13:18:21Z",
+   "created_at_i": 1794403101
+  },
+  {
+   "objectID": "50453055",
+   "title": "Show HN: Beam – Pairing machines with passkeys; replace SSH&VPN's with Tailcat",
+   "url": "https://github.com/notaharness/beam",
+   "author": "hermannbjorgvin",
+   "points": 1,
+   "created_at": "2026-11-11T13:17:26Z",
+   "created_at_i": 1794403046
+  },
+  {
+   "objectID": "50453034",
+   "title": "Show HN: Editmamei – Giving AI agents access to desktop Photoshop and GIMP",
+   "url": "https://github.com/editmamei/editmamei",
+   "author": "belcairn",
+   "points": 1,
+   "created_at": "2026-11-11T13:14:56Z",
+   "created_at_i": 1794402896
+  },
+  {
+   "objectID": "50453033",
+   "title": "Show HN: Episteme AI – Self-healing roadmaps with paywall and dead-link checks",
+   "url": "https://github.com/SreeNaresh1/episteme-ai",
+   "author": "SreeNaresh1",
+   "points": 1,
+   "created_at": "2026-11-11T13:14:51Z",
+   "created_at_i": 1794402891
+  },
+  {
+   "objectID": "50453025",
+   "title": "Show HN: I checked 10 AI-written patches to real C++ projects – 6 didn't hold up",
+   "url": "https://unfix.dev/",
+   "author": "u-pump",
+   "points": 1,
+   "created_at": "2026-11-11T13:14:12Z",
+   "created_at_i": 1794402852
+  },
+  {
+   "objectID": "50453016",
+   "title": "Show HN: I Rebuilt iCloud's Apps in Rust for Linux, Windows and Android",
+   "url": "https://github.com/YashwanthKamireddi/Skykeep",
+   "author": "YashOnYC",
+   "points": 2,
+   "created_at": "2026-11-11T13:13:33Z",
+   "created_at_i": 1794402813
+  },
+  {
+   "objectID": "50452995",
+   "title": "Show HN: Perl:CodeMap – Interactive visualization of Perl codebases",
+   "url": "https://interrupt21h.github.io/perl-codemap/",
+   "author": "int0x21",
+   "points": 1,
+   "created_at": "2026-11-11T13:11:28Z",
+   "created_at_i": 1794402688
+  },
+  {
+   "objectID": "50452933",
+   "title": "Show HN: PairOnce – Files between phone and computer, no app needed",
+   "url": "https://paironce.com/",
+   "author": "PairOnce",
+   "points": 2,
+   "created_at": "2026-11-11T13:04:49Z",
+   "created_at_i": 1794402289
+  },
+  {
+   "objectID": "50452926",
+   "title": "Show HN: Komrad – an AI agent that does not work for you",
+   "url": "https://komr.ad/",
+   "author": "harelj6",
+   "points": 3,
+   "created_at": "2026-11-11T13:04:14Z",
+   "created_at_i": 1794402254
+  },
+  {
+   "objectID": "50452916",
+   "title": "Show HN: Mandaboard, privacy-focused kindness trove, CBT log and vision board",
+   "url": "https://mandaboard.aquaflamingolabs.com",
+   "author": "devrob",
+   "points": 2,
+   "created_at": "2026-11-11T13:03:14Z",
+   "created_at_i": 1794402194
+  }
+ ],
+ "nbHits": 26,
+ "page": 0,
+ "nbPages": 1,
+ "hitsPerPage": 50
+}

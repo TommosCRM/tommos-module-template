@@ -1,0 +1,82 @@
+{
+  "records": [
+    {
+      "source": "fictional-register",
+      "key": "FN-0001",
+      "matched": "an open notice of the fictional register",
+      "title": "Testing of the citizen portal (fictional)",
+      "buyer": {
+        "name": "The Borough of Nowhere (fictional)"
+      },
+      "country": "GB",
+      "due_date": "2026-12-01",
+      "posted_date": "2026-11-09",
+      "source_url": "https://github.com/TommosCRM/tommos-module-template/blob/main/data/fictional-notices.json#FN-0001",
+      "description": "A fictional notice: the borough asks for the testing of its citizen portal before it opens.",
+      "value_estimate": {
+        "low": 40000,
+        "high": 40000,
+        "currency": "GBP"
+      }
+    },
+    {
+      "source": "fictional-register",
+      "key": "FN-0002",
+      "matched": "an open notice of the fictional register",
+      "title": "Load testing of a booking system (fictional)",
+      "buyer": {
+        "name": "The Fictional Harbour Board"
+      },
+      "country": "GB",
+      "due_date": "2026-11-28",
+      "posted_date": "2026-11-09",
+      "source_url": "https://github.com/TommosCRM/tommos-module-template/blob/main/data/fictional-notices.json#FN-0002",
+      "description": "A fictional notice: the board asks for load tests of its booking system at its busiest hour.",
+      "value_estimate": {
+        "low": 25000,
+        "high": 25000,
+        "currency": "GBP"
+      }
+    },
+    {
+      "source": "fictional-register",
+      "key": "FN-0005",
+      "matched": "an open notice of the fictional register",
+      "title": "Support of a records system (fictional)",
+      "buyer": {
+        "name": "The Imaginary College"
+      },
+      "country": "GB",
+      "due_date": "2026-12-15",
+      "posted_date": "2026-11-10",
+      "source_url": "https://github.com/TommosCRM/tommos-module-template/blob/main/data/fictional-notices.json#FN-0005",
+      "description": "A fictional notice: the college asks for support of its records system for two years.",
+      "value_estimate": {
+        "low": 60000,
+        "high": 60000,
+        "currency": "GBP"
+      }
+    },
+    {
+      "source": "fictional-register",
+      "key": "FN-0006",
+      "matched": "an open notice of the fictional register",
+      "title": "Data migration of a library catalogue (fictional)",
+      "buyer": {
+        "name": "The Library of Elsewhere (fictional)"
+      },
+      "country": "GB",
+      "due_date": "2026-12-20",
+      "posted_date": "2026-11-10",
+      "source_url": "https://github.com/TommosCRM/tommos-module-template/blob/main/data/fictional-notices.json#FN-0006",
+      "description": "A fictional notice: the library moves its catalogue to a new system."
+    }
+  ],
+  "cursor": {
+    "since": "2026-11-10",
+    "keys": [
+      "FN-0005",
+      "FN-0006"
+    ]
+  }
+}
