@@ -1,0 +1,24 @@
+{
+ "_about": "A fictional answer of the Hacker News search: no launch, company or amount in it is real. It shows the facts a module names.",
+ "hits": [
+  {
+   "objectID": "fictional-2",
+   "title": "Show HN: Quayside (fictional) – we raised $2.5M in a Seed round to test ports",
+   "url": "https://quayside.example",
+   "author": "fictional",
+   "points": 3,
+   "created_at": "2026-11-17T11:40:00Z",
+   "created_at_i": 1794915600
+  },
+  {
+   "objectID": "fictional-1",
+   "title": "Show HN: Lanternfish (fictional) – a calendar that says no for you",
+   "url": "https://lanternfish.example/",
+   "author": "fictional",
+   "points": 1,
+   "created_at": "2026-11-17T11:20:00Z",
+   "created_at_i": 1794914400
+  }
+ ],
+ "nbPages": 1
+}

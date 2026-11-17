@@ -15,6 +15,24 @@ type Hit = { objectID: string; title?: string; url?: string; created_at?: string
 /** The product's name: the title after «Show HN:», up to its first dash, colon or comma. */
 const theName = (title: string) => title.replace(/^\s*show hn\s*:\s*/i, "").split(/\s+[–—-]\s+|:\s|,\s/)[0].trim().slice(0, 300);
 
+const A_ROUND = /\b(pre-seed|seed|series [a-f])\b/i;
+const AN_AMOUNT = /\braised\s+([$£€])\s?(\d+(?:\.\d+)?)\s*(k|m|mm|million|b|bn|billion)?\b/i;
+const CURRENCIES: Record<string, string> = { $: "USD", "£": "GBP", "€": "EUR" };
+const TIMES: Record<string, number> = { k: 1e3, m: 1e6, mm: 1e6, million: 1e6, b: 1e9, bn: 1e9, billion: 1e9 };
+
+/**
+ * The facts the manifest names (`round` and `amount`), only when the launch's own title says them: a fact is what the
+ * source says, never a guess. A launch that says neither gives no facts.
+ */
+function theFacts(title: string) {
+  const facts: { round?: string; amount?: { amount: number; currency: string } } = {};
+  const round = title.match(A_ROUND)?.[1]?.toLowerCase();
+  if (round) facts.round = round.startsWith("series") ? `Series ${round.slice(-1).toUpperCase()}` : round.charAt(0).toUpperCase() + round.slice(1);
+  const amount = title.match(AN_AMOUNT);
+  if (amount) facts.amount = { amount: Math.round(Number(amount[2]) * (TIMES[(amount[3] ?? "").toLowerCase()] ?? 1)), currency: CURRENCIES[amount[1]] };
+  return Object.keys(facts).length ? facts : undefined;
+}
+
 export async function find(context: { cursor?: { since?: number } | null; now: string }) {
   const since: number = theCursor(context, { since: Math.floor(Date.parse(context.now) / 1000) - 3600 }).since;
   const records: unknown[] = [];
@@ -42,6 +60,7 @@ export async function find(context: { cursor?: { since?: number } | null; now: s
         matched: "a Show HN launch with its own website",
         evidence: [{ what: "Launched on Hacker News (Show HN)", url: `https://news.ycombinator.com/item?id=${hit.objectID}`, date: aDate(hit.created_at), quote: (hit.title ?? "").slice(0, 1000) }],
         score: hit.points,
+        facts: theFacts(hit.title ?? ""),
       };
       try {
         records.push(aProspect(fields));

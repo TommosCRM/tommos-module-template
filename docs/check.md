@@ -34,6 +34,10 @@ check runs each example twice.
 The manifest matches its schema, and Tommos knows its kind and the version of its contract. Fix each field the reason
 names; [the manifest](manifest.md) lists them.
 
+A fact named twice, a fact of a bid module, and more than six facts are refused. When the owner adds a new version, a
+fact whose kind differs from the kind in the version that runs is refused: a fact keeps its kind
+([facts](manifest.md#facts)). The check on your computer does not know the running version, so only Tommos checks this.
+
 ### b. The function find
 
 The entry file holds `find` with its one argument: `export async function find(context)` or `def find(context):`.
@@ -60,6 +64,9 @@ module needs no key of its own to ask a model.
 
 Each record matches its contract and carries `matched`. The reason names the field: `source_url is not a link (http
 or https)`, `matched is missing`. See [the contracts](contracts.md).
+
+Each fact of a record is one the manifest names, with a value of its kind. A fact the manifest does not name, or a
+value of another kind, refuses the record. See [facts](contracts.md#facts).
 
 ### e. The line of what it read
 

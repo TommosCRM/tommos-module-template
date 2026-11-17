@@ -6,9 +6,13 @@
   "kind": "prospect",
   "contract": { "version": 1 },
   "entry": "find.py",
-  "sdk": { "version": "0.1.0" },
+  "sdk": { "version": "0.2.0" },
   "schedule": { "every_minutes": 360 },
   "secrets": [],
   "hosts": ["hn.algolia.com"],
-  "time_limit_seconds": 60
+  "time_limit_seconds": 60,
+  "facts": [
+    { "key": "round", "label": "Round", "kind": "text" },
+    { "key": "amount", "label": "Amount raised", "kind": "money" }
+  ]
 }

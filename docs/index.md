@@ -10,7 +10,7 @@ only the records that pass the contract of their kind.
 | Kind | What a record is | Where it goes in Tommos |
 | --- | --- | --- |
 | `bid` | An open tender of a public buyer | The door of bids: a deal on the board **Bids**, after the triage of Tommo Bids |
-| `prospect` | A company, by the domain of its website | A card on the board **Prospects** |
+| `prospect` | A company, by the domain of its website | A card on the board **Prospecting** |
 
 ## What you write, and what Tommos does
 

@@ -1,0 +1,42 @@
+{
+  "records": [
+    {
+      "domain": "quayside.example",
+      "name": "Quayside (fictional)",
+      "matched": "a Show HN launch with its own website",
+      "evidence": [
+        {
+          "what": "Launched on Hacker News (Show HN)",
+          "url": "https://news.ycombinator.com/item?id=fictional-2",
+          "date": "2026-11-17",
+          "quote": "Show HN: Quayside (fictional) – we raised $2.5M in a Seed round to test ports"
+        }
+      ],
+      "score": 3,
+      "facts": {
+        "round": "Seed",
+        "amount": {
+          "amount": 2500000,
+          "currency": "USD"
+        }
+      }
+    },
+    {
+      "domain": "lanternfish.example",
+      "name": "Lanternfish (fictional)",
+      "matched": "a Show HN launch with its own website",
+      "evidence": [
+        {
+          "what": "Launched on Hacker News (Show HN)",
+          "url": "https://news.ycombinator.com/item?id=fictional-1",
+          "date": "2026-11-17",
+          "quote": "Show HN: Lanternfish (fictional) – a calendar that says no for you"
+        }
+      ],
+      "score": 1
+    }
+  ],
+  "cursor": {
+    "since": 1794915600
+  }
+}

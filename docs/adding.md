@@ -32,7 +32,7 @@ Give the owner of the workspace, or an admin, two things: the link to your repos
    records again, the links that do not open, how fresh the records are, and for bids, how many the triage of Tommo
    Bids sorts «Ours». For a module that asks a model, it shows the cost of a run and of a month.
 6. The owner moves it to **Live**. Its bids go through the door of bids; its companies go onto the board
-   **Prospects**.
+   **Prospecting**.
 
 ## A new version
 

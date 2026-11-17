@@ -15,7 +15,7 @@ match its schema ([check a](check.md#a-the-manifest)).
   "kind": "bid",
   "contract": { "version": 1 },
   "entry": "find.ts",
-  "sdk": { "version": "0.1.0" },
+  "sdk": { "version": "0.2.0" },
   "schedule": { "every_minutes": 1440 },
   "secrets": [],
   "hosts": ["raw.githubusercontent.com"],
@@ -43,6 +43,31 @@ match its schema ([check a](check.md#a-the-manifest)).
 | `time_limit_seconds` | yes | How long one run may take: 10 to 200 (the run, its sandbox and the work after it fit one call of Tommos) |
 | `record_sources` | for a bid | The `source` each of its bids carries, 1 to 10. A bid with another source is refused. A source Tommos keeps itself (`highergov`), or one another module of the workspace names, is refused: a module writes only under a source of its own |
 | `max_model_calls_per_run` | no | The most calls of the tool `ask` one run may make, 0 to 100. Leave it out when the module asks no model |
+| `facts` | no | For a prospect, the facts its records carry, at most six: `{ "key": "round", "label": "Round", "kind": "text" }`. See [Facts](#facts). A bid module names none |
+
+## Facts
+
+A fact is a value your source states about a company, such as the round it raised and the amount. You name each fact
+once in the manifest, and each record gives a value for each fact it knows.
+
+```json
+"facts": [
+  { "key": "round", "label": "Round", "kind": "text" },
+  { "key": "amount", "label": "Amount raised", "kind": "money" }
+]
+```
+
+| Part | What it holds |
+| --- | --- |
+| `key` | The name a record uses: lower case letters, digits and `_`, a letter first, at most 40 characters |
+| `label` | The name a person reads on the screen, such as `Amount raised` |
+| `kind` | `text`, `money`, `count` or `date`. [The contracts](contracts.md#facts) show the value of each kind |
+
+A manifest names at most six facts, and each key once. Their order is the order the screens show them: a card on the
+board **Prospecting** shows the first two, and the company's page shows all of them.
+
+A new version of the module may add a fact or leave one out. It may not change the kind of a fact the running version
+names: Tommos refuses that version ([check a](check.md#a-the-manifest)). For a new kind, name a new fact.
 
 ## Hosts
 

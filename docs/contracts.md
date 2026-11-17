@@ -56,7 +56,7 @@ query (such as `?token=`). Tommos refuses such a record with its reason.
 ## Prospect, version 1
 
 A prospect is one company, one record per module and domain. Two modules that find the same domain make one card on
-the board **Prospects**, with the evidence of both.
+the board **Prospecting**, with the evidence of both.
 
 | Field | Required | What it holds |
 | --- | --- | --- |
@@ -66,6 +66,7 @@ the board **Prospects**, with the evidence of both.
 | `evidence` | yes | 1 to 50 facts: `{ "what": "...", "url": "...", "date": "YYYY-MM-DD", "quote": "..." }`; `what` and `url` are required |
 | `segment` | no | A segment your module gives as a fact, at most 100 characters |
 | `score` | no | A number your module gives as a fact |
+| `facts` | no | The value of each fact the manifest names that the record knows, by its key: `{ "round": "Seed" }`. See [Facts](#facts) |
 | `country` | no | ISO 3166 alpha-2 |
 | `people` | no | Each person you know: `{ "name": "...", "title": "...", "email": "...", "url": "..." }` |
 
@@ -88,3 +89,44 @@ words.
   "score": 1
 }
 ```
+
+## Facts
+
+A prospect module names its facts in [the manifest](manifest.md#facts): at most six, each with a key, a label and a
+kind. A record carries a value for each fact it knows, under `facts`, by the fact's key. A record that knows no fact
+leaves `facts` out. Give a fact only when the source states it; a fact is never a guess.
+
+| Kind | The value | An example |
+| --- | --- | --- |
+| `text` | A text, at most 300 characters | `"Seed"` |
+| `money` | An amount and its currency, ISO 4217 | `{ "amount": 2500000, "currency": "USD" }` |
+| `count` | A whole number, 0 or more | `12` |
+| `date` | A day, `YYYY-MM-DD` | `"2026-11-17"` |
+
+The prospect example names `round` (text) and `amount` (money). It takes them only from the words of the launch's own
+title. A record of its fictional example:
+
+```json
+{
+  "domain": "quayside.example",
+  "name": "Quayside (fictional)",
+  "matched": "a Show HN launch with its own website",
+  "evidence": [
+    {
+      "what": "Launched on Hacker News (Show HN)",
+      "url": "https://news.ycombinator.com/item?id=fictional-2",
+      "date": "2026-11-17",
+      "quote": "Show HN: Quayside (fictional) – we raised $2.5M in a Seed round to test ports"
+    }
+  ],
+  "score": 3,
+  "facts": { "round": "Seed", "amount": { "amount": 2500000, "currency": "USD" } }
+}
+```
+
+Tommos keeps the facts with the evidence of the company, with their labels. A card on the board **Prospecting** shows
+the first two facts the manifest names; the company's page shows all of them.
+
+Tommos refuses a record that carries a fact the manifest does not name, or a value of another kind, with its reason
+([check d](check.md#d-the-records)): `facts.round is not a value of the kind count: facts.round must be a whole number`.
+A bid carries no facts.
