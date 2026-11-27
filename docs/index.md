@@ -16,7 +16,7 @@ only the records that pass the contract of their kind.
 
 You write the manifest and the function `find`. Tommos does the rest:
 
-1. It runs `find` when the schedule of the source comes, never before.
+1. It runs `find` when the schedule of the scout comes, never before.
 2. It gives `find` the cursor of the last good run, and keeps the new cursor only when the run worked.
 3. It checks each record against the contract of its kind, refuses the ones that fail with the reason, and takes the others.
 4. It keeps one record per source and key: a record that comes again changes the record it is.
@@ -36,7 +36,7 @@ Your module never sees the database. It sees its own secrets and the hosts its m
 7. Run [the check](check.md) until it passes. Push. The GitHub workflow runs the same check.
 8. Push a tag, such as `v0.1.0`, and [give the link to the owner](adding.md).
 
-## A new source starts in Trial
+## A new scout starts in Trial
 
-A module the owner adds is a source in **Trial**. Its records go to a trial lane only: no deal, no card. After its
+A module the owner adds is a scout in **Trial**. Its records go to a trial lane only: no deal, no card. After its
 first runs, the owner reads its trial report and moves it to **Live**. Only a person does that.

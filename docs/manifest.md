@@ -31,7 +31,7 @@ match its schema ([check a](check.md#a-the-manifest)).
 | --- | --- | --- |
 | `manifest_version` | yes | Always `1` |
 | `name` | yes | The module's id: lower case letters, digits and dashes, 2 to 63 characters. A module with the same name in a workspace is a new version of it |
-| `title` | yes | The name a person reads in **Settings, Sources**, at most 120 characters |
+| `title` | yes | The name a person reads in **Settings, Scouts**, at most 120 characters |
 | `about` | no | One or two sentences: what the module finds |
 | `kind` | yes | `bid` or `prospect` |
 | `contract.version` | yes | The version of the contract of the kind: `1` |
@@ -77,7 +77,7 @@ A run reaches only the hosts the manifest names. The sandbox's firewall allows t
 
 ## Secrets
 
-The owner fills each secret in **Settings, Sources**. Tommos keeps it encrypted, and the screen shows only its last
+The owner fills each secret in **Settings, Scouts**. Tommos keeps it encrypted, and the screen shows only its last
 four characters. Your module reads it from the environment, by its name. Tommos takes the value of every secret out
 of your log lines and errors before it keeps them. A secret that is a key of a model is refused
 ([check k](check.md#k-the-key-of-a-model)).

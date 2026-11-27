@@ -98,7 +98,7 @@ reaches this one door of Tommos and no other path of it.
 The limits:
 
 - The manifest names `max_model_calls_per_run`. A call past it is refused with `AskRefused`, and the run goes on.
-- The owner sets the most the source may spend on the model in a day, London time, in **Settings, Sources**. Each call holds its worst cost before the model is asked, so calls at once cannot pass it; a call past it is refused the same way.
+- The owner sets the most the scout may spend on the model in a day, London time, in **Settings, Scouts**. Each call holds its worst cost before the model is asked, so calls at once cannot pass it; a call past it is refused the same way.
 - Each call is a line of the run's log: the model, the tokens in and out, and the cost. The trial report shows the cost of one run and of a month.
 
 While Tommos runs your examples, `ask` answers from `responses.json`, `"ask": [{ "text": "..." }, ...]`, one answer for

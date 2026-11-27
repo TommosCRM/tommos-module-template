@@ -4,7 +4,7 @@ A module finds records for Tommos: open tenders (a **bid**) or companies (a **pr
 `find`. Tommos runs it on its own schedule, in a sandbox, and checks every record before it takes it.
 
 This repository is the reference module. Fork it, put your logic in `find`, push a tag, and give the link to the
-owner of the workspace. They add it in **Settings, Sources**.
+owner of the workspace. They add it in **Settings, Scouts**.
 
 ## Quick start
 
