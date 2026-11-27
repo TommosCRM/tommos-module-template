@@ -6,7 +6,7 @@
   "kind": "prospect",
   "contract": { "version": 1 },
   "entry": "find.py",
-  "sdk": { "version": "0.2.0" },
+  "sdk": { "version": "0.3.0" },
   "schedule": { "every_minutes": 360 },
   "secrets": [],
   "hosts": ["hn.algolia.com"],

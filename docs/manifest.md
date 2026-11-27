@@ -15,7 +15,7 @@ match its schema ([check a](check.md#a-the-manifest)).
   "kind": "bid",
   "contract": { "version": 1 },
   "entry": "find.ts",
-  "sdk": { "version": "0.2.0" },
+  "sdk": { "version": "0.3.0" },
   "schedule": { "every_minutes": 1440 },
   "secrets": [],
   "hosts": ["raw.githubusercontent.com"],

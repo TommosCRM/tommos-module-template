@@ -7,11 +7,11 @@ The tools come as a package of a version: `@tommos/module-sdk` for TypeScript an
 Take them as a package; never copy their files into your module ([check c](check.md#c-the-tools)).
 
 ```json
-{ "dependencies": { "@tommos/module-sdk": "github:TommosCRM/tommos-module-sdk#v0.2.0" } }
+{ "dependencies": { "@tommos/module-sdk": "github:TommosCRM/tommos-module-sdk#v0.3.0" } }
 ```
 
 ```text
-tommos-module-sdk @ git+https://github.com/TommosCRM/tommos-module-sdk@v0.2.0#subdirectory=python
+tommos-module-sdk @ git+https://github.com/TommosCRM/tommos-module-sdk@v0.3.0#subdirectory=python
 ```
 
 The version in `package.json` or `requirements.txt` must be the version of `sdk.version` in the manifest. In the
