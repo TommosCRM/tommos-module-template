@@ -22,7 +22,8 @@ Give the owner of the workspace, or an admin, two things: the link to your repos
 
 ## What the owner sees
 
-1. **Settings, Scouts**, the link to the reference module, and **Add a scout** by a link and a tag, or by a zip.
+1. **Settings, Scouts**, and **New scout**: its form shows the link to the reference module, and adds a scout by a link
+   and a tag, or by a zip.
 2. Tommos checks the module at once, in about a minute. It is added only when every [check](check.md) passes. Each
    failed check is said in words, with its name: give those words to the developer.
 3. The owner fills the secrets the manifest names and sets the schedule: every hour, 6 hours, 12 hours, day or week,
