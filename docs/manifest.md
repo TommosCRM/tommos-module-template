@@ -15,7 +15,7 @@ match its schema ([check a](check.md#a-the-manifest)).
   "kind": "bid",
   "contract": { "version": 1 },
   "entry": "find.ts",
-  "sdk": { "version": "0.3.0" },
+  "sdk": { "version": "0.4.0" },
   "schedule": { "every_minutes": 1440 },
   "secrets": [],
   "hosts": ["raw.githubusercontent.com"],
@@ -43,6 +43,8 @@ match its schema ([check a](check.md#a-the-manifest)).
 | `time_limit_seconds` | yes | How long one run may take: 10 to 200 (the run, its sandbox and the work after it fit one call of Tommos) |
 | `record_sources` | for a bid | The `source` each of its bids carries, 1 to 10. A bid with another source is refused. A source Tommos keeps itself (`highergov`), or one another module of the workspace names, is refused: a module writes only under a source of its own |
 | `max_model_calls_per_run` | no | The most calls of the tool `ask` one run may make, 0 to 100. Leave it out when the module asks no model |
+| `integrations` | no | The integrations of the workspace the module reads, by their ids, such as `["crunchbase"]`. A person connects each one in Tommos, in Settings, Integrations; the module names no secret for it. Tommos puts the sign-in on the module's calls to that integration's hosts, and the module never sees it: send no `authorization` header of your own there. Name those hosts in `hosts` as they stand (a wildcard does not count). `time_limit_seconds` is then at most 155. While an integration is not connected, the module does not run |
+| `integration_use` | with an integration that counts its use | The most one run may use of it, in that service's own unit: `[{ "integration": "crunchbase", "most_per_run": 10800 }]`. A run does not start when less than this is left of the month. Make each charged call with `tries: 1` (Python: `tries=1`): a call that was charged and lost is then not charged again |
 | `facts` | no | For a prospect, the facts its records carry, at most six: `{ "key": "round", "label": "Round", "kind": "text" }`. See [Facts](#facts). A bid module names none |
 
 ## Facts
